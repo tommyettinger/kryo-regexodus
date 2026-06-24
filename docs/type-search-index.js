@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.github.tommyettinger.kryo.regexodus","l":"CharBitSetSerializer"},{"p":"com.github.tommyettinger.kryo.regexodus","l":"PatternSerializer"}];updateSearchResults();
